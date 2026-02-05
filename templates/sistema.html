@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="mb-5">
+    <h2 class="fw-bold mb-4 border-bottom pb-3 text-success">Sistema de Gestión Ambiental (SGA)</h2>
+    <div class="row">
+        <div class="col-md-8">
+            <p class="text-secondary">
+                Un Sistema de Gestión Ambiental es una herramienta estructurada que permite a las organizaciones 
+                controlar el impacto de sus actividades sobre el medio ambiente, optimizando procesos y asegurando 
+                el cumplimiento de la normativa legal vigente.
+            </p>
+            <h4 class="mt-4 fw-bold">Política Ambiental UTNG</h4>
+            <p class="bg-light p-4 rounded-3 border-start border-success border-4 italic">
+                "La comunidad universitaria asume el compromiso en la prevención y mitigación de la contaminación 
+                ambiental y el uso eficiente de sus recursos, fomentando la responsabilidad social con apego a la 
+                normatividad ambiental vigente y otros requisitos aplicables, centrado en la mejora continua."
+            </p>
+        </div>
+        <div class="col-md-4">
+            <img src="{{ url_for('static', filename='images/sistema.jpg') }}" 
+                 class="img-fluid rounded-3 mb-4 shadow" alt="Gestión Ambiental">
+        </div>
+    </div>
+</div>
+
+<div class="mt-5">
+    <h3 class="fw-bold mb-4 text-center">Protocolos de Emergencia Ambiental</h3>
+    <div class="row g-4 text-center">
+        <div class="col-6 col-md-3">
+            <div class="p-4 rounded-4 bg-white border border-light shadow-sm">
+                <p class="small fw-bold mb-0">PROTOCOLO 1</p>
+                <p class="text-muted small mb-0">Explosión en Exteriores</p>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="p-4 rounded-4 bg-white border border-light shadow-sm">
+                <p class="small fw-bold mb-0">PROTOCOLO 2</p>
+                <p class="text-muted small mb-0">Fuga de Gas</p>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="p-4 rounded-4 bg-white border border-light shadow-sm">
+                <p class="small fw-bold mb-0">PROTOCOLO 3</p>
+                <p class="text-muted small mb-0">Incendio</p>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="p-4 rounded-4 bg-white border border-light shadow-sm">
+                <p class="small fw-bold mb-0">PROTOCOLO 4</p>
+                <p class="text-muted small mb-0">Derrame de Sustancias</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="text-center mb-5">
+    <h2 class="display-6 fw-bold text-dark mb-4">El planeta para las futuras generaciones</h2>
+    <p class="text-secondary mx-auto" style="max-width: 800px;">
+        La sustentabilidad se define como la capacidad de satisfacer las necesidades actuales sin comprometer 
+        los recursos y posibilidades de las generaciones futuras.
+    </p>
+</div>
+
+<div class="row g-4 align-items-center">
+    <div class="col-md-6">
+        <img src="{{ url_for('static', filename='images/futuro.jpg') }}" 
+             class="img-fluid rounded-4 shadow-lg" alt="Futuro Sostenible">
+    </div>
+    <div class="col-md-6">
+        <div class="p-4">
+            <h4 class="fw-bold mb-3">Responsabilidad Social Universitaria</h4>
+            <p class="text-muted">
+                En la UTNG, formamos profesionales conscientes de que cada decisión técnica o administrativa tiene 
+                un eco en la salud del planeta. Preservar el entorno no es opcional, es el cimiento de la supervivencia.
+            </p>
+            <ul class="list-unstyled mt-4 text-secondary">
+                <li class="mb-2">— Preservación de la biodiversidad local</li>
+                <li class="mb-2">— Uso eficiente de la energía eléctrica</li>
+                <li class="mb-2">— Cultura de ahorro de agua</li>
+                <li class="mb-2">— Reducción de la huella de carbono</li>
+            </ul>
+        </div>
+    </div>
+</div>
+{% endblock %}

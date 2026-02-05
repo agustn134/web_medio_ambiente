@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="text-center mb-5">
+    <h2 class="fw-bold text-success display-6 mb-3">La Regla de las 3 R</h2>
+    <p class="text-muted">Una guía práctica para reducir nuestra huella ecológica diaria.</p>
+</div>
+
+<div class="row g-4">
+    <!-- Reducir -->
+    <div class="col-md-4">
+        <div class="h-100 p-4 rounded-4 bg-white border-top border-success border-4 shadow-sm text-center">
+            <h4 class="fw-bold text-dark mb-3">Reducir</h4>
+            <p class="text-secondary small">
+                Consiste en simplificar el consumo de productos directos. Si reducimos el consumo, reducimos el impacto.
+            </p>
+            <hr class="w-25 mx-auto">
+            <p class="x-small text-muted italic">"Menos es más"</p>
+        </div>
+    </div>
+    <!-- Reutilizar -->
+    <div class="col-md-4">
+        <div class="h-100 p-4 rounded-4 bg-white border-top border-success border-4 shadow-sm text-center">
+            <h4 class="fw-bold text-dark mb-3">Reutilizar</h4>
+            <p class="text-secondary small">
+                Dar una segunda vida a los objetos antes de desecharlos. Fomenta la creatividad y el ahorro.
+            </p>
+            <hr class="w-25 mx-auto">
+            <p class="x-small text-muted italic">"Todo tiene una segunda oportunidad"</p>
+        </div>
+    </div>
+    <!-- Reciclar -->
+    <div class="col-md-4">
+        <div class="h-100 p-4 rounded-4 bg-white border-top border-success border-4 shadow-sm text-center">
+            <h4 class="fw-bold text-dark mb-3">Reciclar</h4>
+            <p class="text-secondary small">
+                Procesar los desechos para que puedan ser usados nuevamente como materia prima.
+            </p>
+            <hr class="w-25 mx-auto">
+            <p class="x-small text-muted italic">"Transformación responsable"</p>
+        </div>
+    </div>
+</div>
+
+<div class="mt-5 text-center">
+    <img src="{{ url_for('static', filename='images/reciclaje.jpg') }}" 
+         class="img-fluid rounded-4 shadow-lg" style="max-height: 400px;" alt="Ciclo de Reciclaje">
+</div>
+{% endblock %}
